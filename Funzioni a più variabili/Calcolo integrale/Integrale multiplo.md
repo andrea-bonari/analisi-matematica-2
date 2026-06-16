@@ -19,7 +19,8 @@
 
 ### Teorema di inversione locale
 >[!note]
->Sia $\overrightarrow{f}:A\subseteq\mathbb{R}^{n}\to\mathbb{R}^{n}\in c^{1}(A;\mathbb{R}^{n})$ con $A$ aperto. Se la Jacobiana di $\overrightarrow{f}$ in $\overrightarrow{x}_{0}\in A$, cioè $\det J_{\overrightarrow{f}}(\overrightarrow{x}_{0})$, è non nullo, allora $\exists U\text{ aperto }\subseteq A$ contenente $\overrightarrow{x}_{0}$ e $V$ aperto contenente $f(\overrightarrow{x}_{0})$ tale che $f:U\to V$ è un cambiamento di variabile, e $\forall \overrightarrow{x}\in U$: $$J_{\overrightarrow{f}^{-1}}(\overrightarrow{f}(\overrightarrow{x}))= \left(J_\overrightarrow{f}(\overrightarrow{x}) \right)^{-1}$$
+>Sia $\overrightarrow{f}:A\subseteq\mathbb{R}^{n}\to\mathbb{R}^{n}\in c^{1}(A;\mathbb{R}^{n})$ con $A$ aperto. Se la Jacobiana di $\overrightarrow{f}$ in $\overrightarrow{x}_{0}\in A$, cioè $\det J_{\overrightarrow{f}}(\overrightarrow{x}_{0})$, è non nullo, allora $\exists U\text{ aperto }\subseteq A$ contenente $\overrightarrow{x}_{0}$ e $V$ aperto contenente $f(\overrightarrow{x}_{0})$ tale che $f:U\to V$ è un cambiamento di variabile, e $\forall \overrightarrow{x}\in U$:
+>$$J_{\overrightarrow{f}^{-1}}(\overrightarrow{f}(\overrightarrow{x}))= \left(J_{\overrightarrow{f}}(\overrightarrow{x}) \right)^{-1}$$
 
 ### Teorema di formula di integrazione con cambio di variabili
 >[!note]
